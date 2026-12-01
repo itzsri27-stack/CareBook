@@ -1,0 +1,26 @@
+{
+  "name": "carebook-doctor-appointment-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack doctor appointment booking system built with vanilla JavaScript, Express and SQLite.",
+  "main": "server.js",
+  "packageManager": "npm@10.8.2",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check database/db.js && node --check database/seed.js && node --check database/session-store.js && node --check middleware/auth.js && node --check routes/auth.js && node --check routes/doctors.js && node --check routes/availability.js && node --check routes/appointments.js && node --check routes/admin.js && node --check public/js/app.js && node --check public/js/portals.js && node --check public/js/pages.js",
+    "test": "node tests/smoke.js"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.8.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-session": "^1.18.1",
+    "helmet": "^8.0.0"
+  }
+}
